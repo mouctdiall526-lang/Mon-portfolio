@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amadou Mouctar Diallo | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">AMD<span>.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section d-flex align-items-center">
+        <div class="container text-center text-white" data-aos="zoom-in">
+            <h1 class="display-2 fw-bold">Amadou Mouctar Diallo</h1>
+            <p class="lead mb-4">Étudiant en Licence 3 | Développeur Web & Mobile</p>
+            <p class="text-secondary">Université Cheikh Hamidou Kane (UCHK)</p>
+            <div class="mt-4">
+                <a href="#contact" class="btn btn-primary btn-lg px-4 me-2">Me contacter</a>
+                <a href="#" class="btn btn-outline-light btn-lg px-4">Mon CV</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6" data-aos="fade-right">
+                    <img src="./images/moi.jpg" alt="Amadou Mouctar" class="img-fluid rounded-circle shadow">
+                </div>
+                <div class="col-md-6" data-aos="fade-left">
+                    <h2 class="fw-bold mb-4">Passionné par le Digital</h2>
+                    <p>Actuellement en fin de cycle de licence à l'<strong>Université Cheikh Hamidou Kane</strong>, je me spécialise dans la création d'applications web modernes et de solutions mobiles intuitives.</p>
+                    <p>Mon objectif est de transformer des idées complexes en expériences numériques fluides et accessibles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="bg-light py-5">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5">Mes Compétences</h2>
+            <div class="row g-4">
+                <div class="col-md-3" data-aos="flip-up">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <i class="bi bi-code-slash display-4 text-primary"></i>
+                        <h4 class="mt-3">Web Design</h4>
+                        <p>HTML5, CSS3, Bootstrap</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="flip-up" data-aos-delay="100">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <i class="bi bi-phone display-4 text-primary"></i>
+                        <h4 class="mt-3">Mobile</h4>
+                        <p>React Native / Flutter</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="flip-up" data-aos-delay="200">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <i class="bi bi-database display-4 text-primary"></i>
+                        <h4 class="mt-3">Backend</h4>
+                        <p>PHP, MySQL, Node.js</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="flip-up" data-aos-delay="300">
+                    <div class="card p-4 border-0 shadow-sm h-100">
+                        <i class="bi bi-git display-4 text-primary"></i>
+                        <h4 class="mt-3">Outils</h4>
+                        <p>Git, GitHub, Figma</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="max-width-700 mx-auto text-center" data-aos="fade-up">
+                <h2 class="fw-bold mb-4">Travaillons ensemble</h2>
+                <form class="row g-3">
+                    <div class="col-md-6 text-start">
+                        <label class="form-label">Nom</label>
+                        <input type="text" class="form-control" placeholder="Votre nom">
+                    </div>
+                    <div class="col-md-6 text-start">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="votre@email.com">
+                    </div>
+                    <div class="col-12 text-start">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4"></textarea>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary px-5">Envoyer</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">&copy; 2026 Amadou Mouctar Diallo - Tous droits réservés.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
